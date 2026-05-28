@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.noscroll::-webkit-scrollbar{
+    scrollbar-width: none;
+}
